@@ -20,7 +20,15 @@ const ProjectsSection: React.FC = () => {
       description: "Personal event manager and excitement tracker, now on the iOS app store for iPhone!",
       techStack: ["React Native", "Expo", "Node.js", "Firebase", "Typescript"],
       url: "https://apps.apple.com/ma/app/tickr-countdown-timer/id6755743997"
+    },
+    {
+      id: 2,
+      title: "COMING SOON: StreakForge - Habit Tracker",
+      description: "I am working on the backend for a habit tracking app that helps you build and maintain positive habits with streaks and reminders. The purpose of this project is to enforce learning of database management, containerization, and api management. This project is currently in development.",
+      techStack: ["Java", "Spring Boot", "PostgreSQL", "Docker"],
+      url: "#"
     }
+
   ];
 
   const cardVariants = {
