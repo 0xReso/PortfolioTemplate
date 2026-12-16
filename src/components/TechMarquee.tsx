@@ -45,14 +45,14 @@ const TechMarquee: React.FC = () => {
       
       {/* Top row - scrolling right */}
       <div className="relative overflow-hidden ">
-        <div className="animate-scroll-right flex whitespace-nowrap py-5">
+        <div className="animate-scroll-right flex w-max whitespace-nowrap py-5">
           {renderMarqueeItems(techStackRow1)}
         </div>
       </div>
       
       {/* Bottom row - scrolling left */}
       <div className="relative overflow-hidden mt-10">
-        <div className="animate-scroll-left flex whitespace-nowrap py-5">
+        <div className="animate-scroll-left flex w-max whitespace-nowrap py-5">
           {renderMarqueeItems(techStackRow2)}
         </div>
       </div>
