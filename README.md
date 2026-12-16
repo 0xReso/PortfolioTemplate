@@ -60,5 +60,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-Template author: [Ayush Raghuvanshi](https://github.com/Resorcinolworks)
+Template author: [0xReso] (https://github.com/0xReso)
 

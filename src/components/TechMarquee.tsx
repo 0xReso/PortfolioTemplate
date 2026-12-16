@@ -28,7 +28,7 @@ const TechMarquee: React.FC = () => {
   const renderMarqueeItems = (items: Array<{ name: string; icon: React.ReactNode }>) => {
     // if a seamless continuous scroll isn't needed, no duplication needed.
     return items.map((tech, index) => (
-      <span key={index} className="tech-badge-premium mx-5 flex items-center">
+      <span key={index} className="tech-badge-premium mx-5 flex items-center shrink-0 whitespace-nowrap">
         {tech.icon}
         {tech.name}
       </span>
