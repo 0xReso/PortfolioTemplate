@@ -7,6 +7,7 @@ import ProjectsSection from '@/components/ProjectsSection';
 import EducationTimeline from '@/components/EducationTimeline';
 import WorkTimeline from '@/components/WorkTimeline';
 import ContactSection from '@/components/ContactSection';
+import BlogSection from '@/components/BlogSection';
 
 const Index: React.FC = () => {
   return (
@@ -102,6 +103,7 @@ const Index: React.FC = () => {
           <ProjectsSection />
           <EducationTimeline />
           <WorkTimeline />
+          <BlogSection />
           <ContactSection />
         </main>
         
