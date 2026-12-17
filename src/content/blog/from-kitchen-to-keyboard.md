@@ -10,15 +10,11 @@ Every chapter of my life has taught me something about myself, what motivates me
 
 To understand how we got here, we first need to explore where it all began.
 
-I grew up in North Carolina and attended Cary High School, where I got my first real taste of what it meant to be passionate about something. We had a program called ProStart that allowed us to participate in culinary competitions, and man... we made it big! Well, at least in my eyes.
-
-Our team won first place at a competition and earned the opportunity to compete at the national level. Can you believe they flew us out to California for the finals?
+I grew up in North Carolina and attended Cary High School, where I got my first real taste of what it meant to be passionate about something. We had a program called ProStart that allowed us to participate in culinary competitions, and man... we made it big! Well, at least in my eyes. Our team won first place at a competition and earned the opportunity to compete at the national level. Can you believe they flew us out to California for the finals?
 
 We ended up placing eighth and, at the time, felt absolutely defeated. Looking back, placing eighth at a national competition was something we should have been incredibly proud of. Our mentor saw potential in us and offered us an opportunity to work at the restaurant where he was a sous chef: The Fearrington House.
 
-The opportunity to work at such a prestigious establishment, recognized for its exceptional hospitality and fine dining, was something I was ecstatic about.
-
-Little did I know that this would be the beginning of a career that I would eventually decide to leave behind.
+The opportunity to work at such a prestigious establishment, recognized for its exceptional hospitality and fine dining, was something I was ecstatic about. Little did I know that this would be the beginning of a career that I would eventually decide to leave behind.
 
 After working there, I decided to pursue culinary school at the prestigious Johnson & Wales University, studying culinary arts and business.
 
@@ -30,19 +26,11 @@ I began to realize that being good at something and genuinely enjoying it were t
 
 ## A Change of Direction — From Culinary Arts to Cyber
 
-Eventually, I reached a crossroads.
+Eventually, I reached a crossroads. I started three different businesses, ranging from meal preparation to T-shirt making, to supplement my income while figuring out what my next career move would be.
 
-I started three different businesses, ranging from meal preparation to T-shirt making, to supplement my income while figuring out what my next career move would be.
+Then, my father suggested that I join the military. I jumped at the opportunity and found my way into the IT field, something I had always had a knack for and an interest in ever since building my first computer with my dad. For the first time in a while, I felt like I was stepping into a field where I belonged. And I was good at it, too!
 
-Then, my father suggested that I join the military.
-
-I jumped at the opportunity and found my way into the IT field, something I had always had a knack for and an interest in ever since building my first computer with my dad.
-
-For the first time in a while, I felt like I was stepping into a field where I belonged. And I was good at it, too!
-
-Throughout my military career, I developed my technical skills, took on greater responsibilities, and gained experience managing complex systems and supporting large-scale networks.
-
-However, I'm a creative person by nature, and I didn't quite get that feeling of satisfaction from systems administration. I was confident in my abilities, and my work spoke for itself, but something still felt missing.
+Throughout my military career, I developed my technical skills, took on greater responsibilities, and gained experience managing complex systems and supporting large-scale networks. However, I'm a creative person by nature, and I didn't quite get that feeling of satisfaction from systems administration. I was confident in my abilities, and my work spoke for itself, but something still felt missing.
 
 That's when I started working on personal projects during my time in the service and began exploring software development.
 
@@ -56,9 +44,7 @@ This was where I wanted to be.
 
 ## Rediscovering My Passion
 
-I took the time to research degree programs and decided to go back to college, this time pursuing software engineering.
-
-I made a promise to myself: if I didn't enjoy it, I would stop attending and avoid spending more time pursuing something that wasn't right for me.
+I took the time to research degree programs and decided to go back to college, this time pursuing software engineering. I made a promise to myself: if I didn't enjoy it, I would stop attending and avoid spending more time pursuing something that wasn't right for me.
 
 But here's the thing...
 
@@ -66,15 +52,11 @@ I didn't stop.
 
 I kept going. Almost like an addiction.
 
-Every coding problem, every project, and every new concept scratched an itch that I hadn't been able to satisfy in my previous careers. I was—and still am—on a coding and problem-solving high.
-
-Now, with my coffee in hand and a newfound passion, I continue to build projects, solve coding challenges, explore new frameworks, experiment with different technologies, and grow as a developer.
+Every coding problem, every project, and every new concept scratched an itch that I hadn't been able to satisfy in my previous careers. I was—and still am—on a coding and problem-solving high. Now, with my coffee in hand and a newfound passion, I continue to build projects, solve coding challenges, explore new frameworks, experiment with different technologies, and grow as a developer.
 
 And that's the thing: **I'm a learner!**
 
-I don't think I could ever be truly satisfied in a career where I wasn't consistently challenged to grow and learn something new.
-
-Software development gives me that opportunity. There's always another problem to solve, another technology to explore, or another way to improve something I've already built.
+I don't think I could ever be truly satisfied in a career where I wasn't consistently challenged to grow and learn something new. Software development gives me that opportunity. There's always another problem to solve, another technology to explore, or another way to improve something I've already built.
 
 I think I've finally found my happy place, and I'm determined to turn my ambitions into reality.
 
@@ -84,17 +66,11 @@ Now that I had decided what I wanted my future career to look like, prayed to Go
 
 Well, it was time to get to work.
 
-For my software engineering capstone, I built an application called Tickr.
-
-And man, looking back at it now, there are so many things I would change!
-
-To me, the design was crude, the implementation was simple, and there wasn't much of a monetization strategy. Yet, others who saw it loved it.
+For my software engineering capstone, I built an application called Tickr. And man, looking back at it now, there are so many things I would change! To me, the design was crude, the implementation was simple, and there wasn't much of a monetization strategy. Yet, others who saw it loved it.
 
 Funny how that works, right?
 
-As developers, we're often our own biggest critics. We see every flaw, every improvement that could be made, and every feature we wish we had implemented differently.
-
-But setting aside the design and functionality, I was proud. More than ever.
+As developers, we're often our own biggest critics. We see every flaw, every improvement that could be made, and every feature we wish we had implemented differently. But setting aside the design and functionality, I was proud. More than ever.
 
 Why?
 
@@ -110,9 +86,7 @@ And not just anything. I built something from the ground up, taking it through t
 
 Yes, I said it. Something **I built is on the App Store!**
 
-I had taken an idea and turned it into a tangible product that other people could use.
-
-More importantly, I had completed a project, something I had struggled with in the past. It wasn't perfect, but it didn't need to be. It represented my growth and proved to me that I was capable of seeing an idea through to completion.
+I had taken an idea and turned it into a tangible product that other people could use. More importantly, I had completed a project, something I had struggled with in the past. It wasn't perfect, but it didn't need to be. It represented my growth and proved to me that I was capable of seeing an idea through to completion.
 
 Tickr was the first step toward something new, and hopefully, something much greater.
 
@@ -120,9 +94,7 @@ Tickr was the first step toward something new, and hopefully, something much gre
 
 After completing my first major project, I began working on several smaller ones, including calculators, stock market analysis tools, and other applications that allowed me to experiment with different concepts.
 
-Even with all of this, I found myself getting hungrier for knowledge.
-
-I realized that software development didn't have to be something I only pursued as a hobby on the side. I could actually work toward making it my career.
+Even with all of this, I found myself getting hungrier for knowledge. I realized that software development didn't have to be something I only pursued as a hobby on the side. I could actually work toward making it my career.
 
 So, I got to work.
 
@@ -132,7 +104,7 @@ I'm on fire now!
 
 Of course, that doesn't mean I know everything. Far from it.
 
-There are still coding problems that challenge me, frameworks I'm unfamiliar with, and concepts that take multiple attempts before they finally click.
+There are still coding problems that challenge me.. a lot, frameworks I'm unfamiliar with, and concepts that take multiple attempts before they finally click.
 
 But that's part of what makes this journey so enjoyable. Every time I overcome one of those challenges, I become a little more capable than I was the day before.
 
@@ -154,9 +126,7 @@ I just kept going.
 
 But something was still missing.
 
-I needed a portfolio. Something professional, something that showcased my abilities, and most importantly, something that screamed *me*.
-
-As I continued through this journey, I found myself enjoying React more and more, so I decided to use it to build my portfolio website.
+I needed a portfolio. Something professional, something that showcased my abilities, and most importantly, something that screamed *me*. As I continued through this journey, I found myself enjoying React more and more, so I decided to use it to build my portfolio website.
 
 The only problem? I didn't quite know where to start.
 
@@ -164,11 +134,7 @@ I found a template on GitHub, forked the repository, and finally had a starting 
 
 Man, oh man, did I change things up!
 
-I personalized the design, updated my information, showcased my projects, uploaded my résumé, and began developing new components to make the website my own.
-
-I even built a reusable blogging system using React, TypeScript, Markdown, and Tailwind CSS.
-
-In fact, you're experiencing the result of that work right now by reading this article!
+I personalized the design, updated my information, showcased my projects, uploaded my résumé, and began developing new components to make the website my own. I even built a reusable blogging system using React, TypeScript, Markdown, and Tailwind CSS. In fact, you're experiencing the result of that work right now by reading this article!
 
 I also learned how to deploy my website using Vercel for FREE.
 
@@ -184,9 +150,7 @@ For those unfamiliar with SkillBridge, it's a program that allows eligible milit
 
 For me, it's an opportunity to gain professional software development experience, learn from experienced developers, contribute to meaningful projects, and potentially find my place within the industry.
 
-I'm excited to take what I've learned independently and throughout college and apply it within a professional software development environment.
-
-I want to experience working alongside other developers, participating in code reviews, collaborating on larger projects, and solving real-world problems.
+I'm excited to take what I've learned independently and throughout college and apply it within a professional software development environment. I want to experience working alongside other developers, participating in code reviews, collaborating on larger projects, and solving real-world problems.
 
 I know that I still have a lot to learn, but that's exactly what excites me about this next chapter.
 
@@ -208,9 +172,7 @@ The military taught me leadership, accountability, adaptability, and technical p
 
 Software engineering has given me an opportunity to bring all of those experiences together while rediscovering my passion for creating and learning.
 
-I've come to realize that changing careers doesn't mean the time spent in your previous career was wasted. Every experience contributes something to the person you're becoming.
-
-I genuinely believe that pursuing software development is one of the best decisions I've made, and I plan to see this passion through.
+I've come to realize that changing careers doesn't mean the time spent in your previous career was wasted. Every experience contributes something to the person you're becoming. I genuinely believe that pursuing software development is one of the best decisions I've made, and I plan to see this passion through.
 
 Is the road ahead going to be easy? Probably not.
 
